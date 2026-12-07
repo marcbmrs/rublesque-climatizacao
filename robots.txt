@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rublesque.marcosdevweb.com.br/sitemap.xml
