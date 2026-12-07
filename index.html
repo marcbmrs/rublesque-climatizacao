@@ -252,8 +252,18 @@
       <ul class="rodape__contatos" aria-label="WhatsApp do Ricardo">
         <li><a data-whats href="https://wa.me/5551996016834" target="_blank" rel="noopener">WhatsApp (51) 99601-6834</a></li>
       </ul>
+      <button class="rodape__privacidade" type="button" data-consent-open aria-controls="consentimento-medicao" aria-expanded="false">Privacidade e medição</button>
       <p class="rodape__previa">Site feito pela <a href="https://marcosdevweb.com.br/" target="_blank" rel="noopener">Marcos Dev</a>.</p>
     </footer>
+
+    <section class="consentimento" id="consentimento-medicao" data-consent-panel hidden aria-label="Preferência de medição">
+      <p><strong>Privacidade e medição</strong></p>
+      <p>Com tua permissão, usamos a tag do Google Ads para contar cliques nos botões do WhatsApp e avaliar os anúncios. O clique não confirma que a mensagem foi enviada. Podes mudar tua escolha a qualquer momento no rodapé.</p>
+      <div class="consentimento__acoes">
+        <button type="button" data-consent-reject>Não permitir</button>
+        <button type="button" data-consent-accept>Permitir medição</button>
+      </div>
+    </section>
 
     <!-- FOLHA: assistente de orçamento -->
     <dialog class="folha" id="folha-orcamento" data-folha="orcamento" aria-labelledby="titulo-orcamento">
@@ -336,5 +346,6 @@
 
     <script src="scripts/logica.js"></script>
     <script src="scripts/main.js"></script>
+    <script src="scripts/ads.js"></script>
   </body>
 </html>
