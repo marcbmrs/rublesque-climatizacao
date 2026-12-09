@@ -24,6 +24,22 @@
     <meta name="twitter:description" content="Higienização e instalação de ar-condicionado split em Porto Alegre, feitas pelo próprio Ricardo. Orçamento pelo WhatsApp.">
     <meta name="twitter:image" content="https://rublesque.marcosdevweb.com.br/assets/images/og-rublesque-climatizacao.jpg">
     <meta name="twitter:image:alt" content="Ricardo, da Rublesque Climatização, ao lado de um ar-condicionado split limpo">
+    <script id="google-ads-tag-config">
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      let permissaoAds = null;
+      try { permissaoAds = localStorage.getItem('rublesque_ads_consent_v1'); } catch (_) { /* Navegação privada. */ }
+      const adsPermitidos = permissaoAds === 'granted';
+      gtag('consent', 'default', {
+        ad_storage: adsPermitidos ? 'granted' : 'denied',
+        ad_user_data: adsPermitidos ? 'granted' : 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+      });
+      gtag('js', new Date());
+      gtag('config', 'AW-18621181098');
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18621181098"></script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -285,10 +301,10 @@
 
     <section class="consentimento" id="consentimento-medicao" data-consent-panel hidden aria-label="Preferência de medição">
       <p><strong>Privacidade e medição</strong></p>
-      <p>Com tua permissão, usamos a tag do Google Ads para contar cliques nos botões do WhatsApp e avaliar os anúncios. O clique não confirma que a mensagem foi enviada. Podes mudar tua escolha a qualquer momento no rodapé.</p>
+      <p>A tag do Google Ads registra sinais sem cookies para estimar resultados dos anúncios, mesmo se não escolheres ou recusares cookies. Se permitires, ela também usa cookies para atribuir cliques nos botões do WhatsApp. O clique não confirma que a mensagem foi enviada. Podes mudar tua escolha no rodapé.</p>
       <div class="consentimento__acoes">
-        <button type="button" data-consent-reject>Não permitir</button>
-        <button type="button" data-consent-accept>Permitir medição</button>
+        <button type="button" data-consent-reject>Continuar sem cookies</button>
+        <button type="button" data-consent-accept>Permitir cookies de anúncios</button>
       </div>
     </section>
 
